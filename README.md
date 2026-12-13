@@ -10,7 +10,32 @@
 
 ## About MySteps
 
-MySteps is a free step counter and health diary for Android: steps all day, timed walks, fifteen famous-route journeys, 82 badges, water, weight, sleep, blood pressure, heart rate and an offline UK food diary with barcode scanning. No adverts, no account.
+MySteps counts your steps, times your walks, and keeps water, weight, sleep, blood pressure, heart rate and an offline UK food diary in one place. Everything stays on your phone.
+
+### Steps
+
+- **Counts every step, quietly:** Your phone's own step sensor, accurate and gentle on the battery. Counting carries on after a restart.
+- **A clear Today page:** The day's ring, distance, walking calories, active minutes and floors, with an hour-by-hour chart.
+- **Walks, with or without a route:** Time a walk with pause and resume. Switch on GPS and your route is drawn as a clean outline, with no map service.
+- **Trends and records:** Day, week, month and year, with your best day, best week and longest streak.
+
+### Keeping going
+
+- **Streaks that are fair:** One rest day a week does not break a streak, and an unfinished today never does.
+- **82 badges, four tiers:** Big days, streaks, lifetime steps, walks, climbing, healthy habits and journeys, bronze to platinum.
+- **Fifteen journeys:** Hadrian's Wall, the West Highland Way, the Camino, Route 66 or right round the world, a day's steps at a time.
+
+### Food
+
+- **A food diary that forgives typing:** 147,689 foods: everyday UK foods from the government's food tables and UK branded products. It works with no signal.
+- **Barcode scanning on the phone:** Point the camera at a barcode. It is read on your phone, and nothing is looked up online.
+- **A sensible calorie target:** Worked out from your details, your real step average and your goal, and never set below a safe level.
+
+### Health
+
+- **Water, weight and sleep:** A drink in one tap, weight with a healthy range, and last night's sleep.
+- **Blood pressure and heart rate:** Readings logged with plain words for what they mean, and a reminder to speak to your GP when it matters.
+- **Eight widgets:** Including a water widget that adds a drink with one tap, without opening the app.
 
 ## Download the MySteps APK
 
